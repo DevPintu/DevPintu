@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi 👋, I'm Pintu Kumar
 
-<!--
-**DevPintu/DevPintu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend / Full Stack Developer (React, JavaScript, Node.js, Supabase)
 
-Here are some ideas to get you started:
+I build scalable dashboards, SaaS applications, and modern web interfaces with clean UI and backend integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 💻 2+ years experience in frontend development  
+- ⚛️ Specialized in React.js & JavaScript  
+- 🔗 Experience in Supabase, APIs & CRUD systems  
+- 📊 Built dashboard-based applications with role-based authentication  
+- 🌱 Currently improving full-stack development skills  
+
+---
+
+## 🛠 Tech Stack
+
+**Frontend:** React, JavaScript, HTML, CSS, Tailwind  
+**Backend:** Node.js, Supabase 
+**Database:** PostgreSQL (Supabase), MongoDB (basic)  
+**Tools:** Git, GitHub, Axios, VS Code  
+**Others:** Python (basic), Java (basic)
+
+---
+
+## 📌 Focus Areas
+
+- SaaS Web Applications  
+- Dashboard UI Development  
+- Full Stack Development (MERN/Supabase)  
+- API Integration & Authentication  
+
+---
+
+## 🎯 Current Goal
+
+To become a strong Full Stack Developer building production-ready scalable applications.
+
+---
+
+## 📫 Contact
+
+Email: pintukumar2636j@gmail.com  
+LinkedIn: https://www.linkedin.com/in/pintookumar
